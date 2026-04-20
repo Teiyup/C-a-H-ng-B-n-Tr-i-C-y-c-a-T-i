@@ -1,0 +1,198 @@
+/* Checkout & Order Modals Styles */
+
+.modal-header {
+  border-bottom: 2px solid #f0f0f0;
+}
+
+.modal-title {
+  font-weight: 600;
+  color: #333;
+}
+
+.modal-footer {
+  border-top: 2px solid #f0f0f0;
+}
+
+/* Checkout Form */
+#checkoutForm .form-label {
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 0.5rem;
+}
+
+#checkoutForm .form-control,
+#checkoutForm .form-select {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 0.75rem;
+  font-size: 0.95rem;
+}
+
+#checkoutForm .form-control:focus,
+#checkoutForm .form-select:focus {
+  border-color: #6BB252;
+  box-shadow: 0 0 0 0.2rem rgba(107, 178, 82, 0.25);
+}
+
+/* Voucher Input */
+#voucherCode {
+  text-transform: uppercase;
+  font-weight: 600;
+}
+
+#applyVoucherBtn {
+  border: 1px solid #6BB252;
+  color: #6BB252;
+  font-weight: 600;
+}
+
+#applyVoucherBtn:hover {
+  background-color: #6BB252;
+  color: white;
+}
+
+#voucherMessage {
+  display: block;
+  margin-top: 0.5rem;
+  font-size: 0.85rem;
+}
+
+/* Order Summary Table */
+#checkoutSummary {
+  font-size: 0.9rem;
+}
+
+#checkoutSummary td {
+  padding: 0.5rem 0;
+  color: #555;
+}
+
+#checkoutSummary td:last-child {
+  text-align: right;
+  font-weight: 500;
+}
+
+/* Confirmation Modal */
+.modal-body svg {
+  animation: checkmark-bounce 0.6s ease-in-out;
+}
+
+@keyframes checkmark-bounce {
+  0% {
+    transform: scale(0) rotate(-45deg);
+    opacity: 0;
+  }
+  50% {
+    transform: scale(1.1);
+  }
+  100% {
+    transform: scale(1) rotate(0);
+    opacity: 1;
+  }
+}
+
+#confirmationModal .modal-body {
+  padding: 2rem 1rem;
+}
+
+#confirmationModal h4 {
+  font-weight: 700;
+  color: #333;
+}
+
+#confirmationModal .modal-footer {
+  padding-top: 1rem;
+}
+
+/* Success Modal */
+#successModal .modal-body svg {
+  animation: success-pop 0.6s ease-out;
+}
+
+@keyframes success-pop {
+  0% {
+    transform: scale(0);
+    opacity: 0;
+  }
+  50% {
+    transform: scale(1.1);
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+#successModal h3 {
+  font-weight: 700;
+  color: #28a745;
+  margin-bottom: 1rem;
+}
+
+#successAmount {
+  font-size: 1.3em;
+  font-weight: 700;
+}
+
+/* Buttons */
+.btn-primary {
+  background-color: #6BB252;
+  border-color: #6BB252;
+  font-weight: 600;
+  border-radius: 8px;
+}
+
+.btn-primary:hover {
+  background-color: #5d9a48;
+  border-color: #5d9a48;
+}
+
+.btn-secondary {
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+.btn-success {
+  background-color: #28a745;
+  border-color: #28a745;
+  font-weight: 600;
+  border-radius: 8px;
+}
+
+.btn-success:hover {
+  background-color: #218838;
+  border-color: #218838;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  #checkoutModal .modal-dialog {
+    margin: 1rem;
+  }
+
+  #checkoutForm .form-control,
+  #checkoutForm .form-select {
+    font-size: 16px; /* Prevents zoom on iOS */
+  }
+}
+
+/* Loading spinner */
+.spinner-border-sm {
+  width: 1rem;
+  height: 1rem;
+  border-width: 0.2rem;
+}
+
+/* Input group styling */
+.input-group {
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.input-group .form-control {
+  border-radius: 8px 0 0 8px;
+}
+
+.input-group .btn {
+  border-radius: 0 8px 8px 0;
+}
